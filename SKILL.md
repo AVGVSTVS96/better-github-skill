@@ -1,6 +1,6 @@
 ---
 name: better-github-skill
-description: "GitHub work via gh CLI: PRs, review conversations, CI failures, repo state, rate limits. Use when inspecting a PR, reading a review (bodies, comments, inline threads), debugging CI (finding which run failed, why a check or Actions run is red, reading job logs), waiting on or babysitting a PR (CI, reviews, conflicts), or composing non-trivial gh commands. Scripts cover what raw gh can't do (thread resolution state) or reliably fumbles (PR snapshots, CI log drilldown); use raw gh directly for everything else."
+description: "GitHub work through gh, plus scripts for what raw gh fumbles: one-call PR snapshots, review threads with their resolved state, and a failing CI run down to its log lines. Use when inspecting or babysitting a PR, reading a review, or finding out why CI is red."
 ---
 
 # better-github-skill
